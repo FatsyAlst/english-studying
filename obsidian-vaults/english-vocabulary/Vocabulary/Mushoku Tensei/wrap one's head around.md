@@ -39,6 +39,7 @@ American English idiom from the late 20th century: the image is of your mind phy
 > - *Head* is the most frequent; *brain* (as seen in Mushoku Tensei) and *mind* are common variants.
 > - More neutral synonyms: [[grasp]], *comprehend*, *make sense of*.
 > - ⚠️ Similar meaning in [[grasp]] (from [[Dragon Ball Z]])
+> - ⚠️ Similar meaning in [[fathom]] (from [[Life]])
 
 ---
 

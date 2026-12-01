@@ -48,6 +48,7 @@ From Middle English *padell*, possibly related to Old English *pađ* (path) or f
 > - "Paddling" in sports often refers to using hands/fingers in water
 > - Informal sense: to hit or beat is less commonly used in modern English
 > - Often associated with small boats or canoes
+> - ⚠️ Similar meaning in [[oar]] (from [[Life]])
 
 ---
 

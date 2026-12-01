@@ -20,6 +20,7 @@ Operating or surviving despite financial or other difficulties; staying solvent 
 > - The boat remained afloat despite the storm.
 > - There are rumors afloat about a merger.
 > - We're trying to keep the business afloat during this crisis.
+> - I work two part-time jobs just to stay afloat while I study.
 
 ---
 ## 🌳 Word Family
@@ -36,10 +37,12 @@ Operating or surviving despite financial or other difficulties; staying solvent 
 - set afloat
 - rumors afloat
 - business afloat
+- stay afloat financially
+- barely afloat
 
 ---
 ## 📜 Etymology
-Combination of "a-" (prefix indicating a state) and "float." Originally referred to the physical state of being floating, later extended to figurative uses.
+Combination of "a-" (prefix indicating a state) and "float." Originally referred to the physical state of being floating, later extended to figurative uses. The form goes back to Old English *on flot* "on the water".
 
 ---
 ## 💡 Usage Notes
@@ -48,6 +51,7 @@ Combination of "a-" (prefix indicating a state) and "float." Originally referred
 > - Sense 2: figurative meaning about rumors or news circulating
 > - Sense 3: figurative meaning about survival or solvency
 > - Can be both adjective and adverb
+> - 📺 Also encountered in [[Life]]
 
 ---
 
@@ -59,3 +63,4 @@ Combination of "a-" (prefix indicating a state) and "float." Originally referred
 > | keep afloat | manter flutuando |
 > | stay afloat | permanecer à tona |
 > | rumors afloat | rumores em circulação |
+> | I work two part-time jobs just to stay afloat while I study. | Trabalho em dois empregos de meio período só para me manter à tona enquanto estudo. |

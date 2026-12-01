@@ -53,7 +53,7 @@ From *prize* (noun), which came from Old French *pris* "price, value, reward," f
 ## 💡 Usage Notes
 > [!tip] Notes
 > - **Prized** = valued personally or emotionally; **precious** = very valuable (often sentimental); **valuable** = worth a lot of money (more objective).
-> - Often used before a noun: "prized possession," "prized asset."
+> - Often used before a noun: "prized possession," "prized [[asset]]."
 > - The verb "prize" (to value) is distinct from "prise/[[pry]]" (to lever open), though they are sometimes confused.
 > - Common in both formal and informal contexts.
 

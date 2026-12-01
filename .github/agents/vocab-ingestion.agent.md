@@ -39,7 +39,7 @@ The input may be:
 - A `.txt` file named after its media source (e.g., `Peaky Blinders.txt`, `Dragon Ball Z.txt`)
 - Inline words with a media name specified
 - A note in the vault inbox `Resources/Ingestion pending/{Media Name}.md` (one word or phrase per line; context in parentheses, e.g. `buck (i saw it in "buck naked")`)
-- The `## 🆕 To Learn` section of `Resources/Vocabulary To-Do List.md` (words grouped under a media name; a media-specific instruction may follow the name, e.g. a colour request)
+- `Resources/Vocabulary To-Do List.md` (words grouped under a media link line, e.g. `[[Vocabulary/Life/Life|Life]] (daily life, studies, university, gaming, trips)`; since 10/11/2026 there is no `## 🆕 To Learn` heading and the `Resources/Ingestion pending/` inbox no longer exists). Text in parentheses after the media link describes the media; it is not an instruction unless it clearly asks for something (e.g. a colour request)
 
 After a successful run, clear the processed words from the To-Do list and replace the content of each processed inbox note with a short "✅ Ingested on DD/MM/YYYY" status (the agent cannot delete files — the user deletes them). Keep anything still unresolved at the top of the note.
 
@@ -71,7 +71,7 @@ Search `obsidian-vaults/english-vocabulary/Vocabulary/` for a folder matching th
 **If the media folder does NOT exist**, auto-create the full media setup following this comprehensive checklist:
 
 > **⚠️ Current vault (since the 17/10/2026 "calm edition" redesign) — this overrides steps 4–10 below where they differ:**
-> - **Media page** = frontmatter only + one line of DataviewJS. All charts, lists and search live in `Views/media-page.js` (which calls `Views/word-browser.js`):
+> - **Media page** = frontmatter only + one line of DataviewJS. All charts, lists and search live in `Views/media-page.js` (which calls `Views/vocab-explorer.js` — the activity heatmap + word-card gallery that replaced `word-browser.js` on 01/11/2026):
 >   ```markdown
 >   ---
 >   cssclasses:
@@ -89,7 +89,7 @@ Search `obsidian-vaults/english-vocabulary/Vocabulary/` for a folder matching th
 >   ```
 > - **CSS (steps 5–7): skip.** `vocabulary-theme.css` now uses one accent colour for everything; there are no per-media variables, accent classes or tag colours.
 > - **Graph (step 8):** colour groups use **path queries**, not tags: `{"query": "path:\"Vocabulary/{Media Name}\"  ", "color": {"a": 1, "rgb": {decimal}}}`. Order matters (first match wins): a media whose name starts with another media's name (e.g. *Dragon Ball Super* vs *Dragon Ball*) must be placed **before** the shorter one.
-> - **Homepage (steps 9–10): nothing to add.** The *Media Sources* gallery builds a card automatically from every page tagged `media` that has a `category`; the old per-media word lists were replaced by the single *All Words* browser. Only touch `Homepage.md` to add a placeholder icon for a brand-new category (the `icons` map).
+> - **Homepage (steps 9–10): nothing to add.** The *Media Sources* gallery builds a card automatically from every page tagged `media` that has a `category`; the old per-media word lists were replaced by the single *Words* explorer (`Views/vocab-explorer.js`, `mode: "home"`: heatmap, search and six cards). The Homepage also has an *Exercises* section built from `Exercises/` by `Views/exercise-sets.js`. Only touch `Homepage.md` to add a placeholder icon for a brand-new category (the `icons` map).
 > - **Cover (step 11):** the card shows the category icon until `media/covers/{slug}-cover.jpg` exists (2:3 portrait, ~400 px wide). Covers are greyscale until hovered.
 
 #### Step-by-Step Media Bootstrapping:
@@ -565,7 +565,7 @@ a.tag[href*="{tag}"] { background: rgba({r},{g},{b},0.12); color: var(--media-{n
 }
 ```
 
-### Homepage Word List Pattern — ⛔ obsolete since 17/10/2026 (replaced by `Views/word-browser.js`)
+### Homepage Word List Pattern — ⛔ obsolete since 17/10/2026 (replaced by `Views/word-browser.js`, and since 01/11/2026 by `Views/vocab-explorer.js`)
 Each media has a paginated DataviewJS section under `## 📚 All Words by Media`:
 - Header: `### {emoji} {Media Name}`
 - DataviewJS queries `dv.pages('"Vocabulary/{Media Name}"')`
@@ -670,6 +670,13 @@ Before finishing a run, the agent should ask itself:
 16. **Inline italics in sense labels** — never put `*…*` inside the italic part-of-speech label of `### Sense N — *…*`; use quotes instead (`*adjective, "whipped"*`).
 17. **Unclear input** — if a word or phrase can't be identified with confidence (e.g. `string by`), don't guess: leave it in the inbox note and ask the user for the sentence where they heard it.
 
+18. **Keep each file's line endings.** Some older cards (for example `dubious.md`) use CRLF, newer ones LF. Detect it from the bytes (Python's text mode hides it) and write the file back the same way; when inserting text into a CRLF file, insert CRLF.
+19. **The card keeps the form the user met.** A new card for `stroking`, `straps` or `a hankering for` keeps that form as its filename (like `delving.md`, `crops.md`); only map to an existing card when one already exists for the lemma (`buckles` → `buckle.md`). When the same word is listed twice (`stakeholders` and `stakeholder`), make one card and report it.
+20. **Informal derivatives and regional words** that are missing from standard dictionaries (*douchebaggy*, *kot*): still create the card, say so in the Usage Notes (the base word, the region, the register), and tag the register (`slang`, `offensive`, `location`).
+21. **Examples should fit the user's life.** For the *Life* media (daily life, studies, university in Leuven, labs, gaming, trips) write examples from that world; Portuguese translations are Brazilian.
+22. **Link density.** `⚠️ Similar meaning` goes only to the closest near-synonyms (usually 1–2 per card) and always gets a reciprocal line in the existing card; when an existing note already lists the new word as a synonym, only wrap the mention in `[[ ]]` instead of adding a second line.
+23. **Enriching an existing card for a new sense** (*strip* got four noun senses) numbers the new senses after the existing ones and notes any frequency-order exception; add translation rows for every new example.
+
 ---
 
 ## 📝 Changelog
@@ -687,3 +694,11 @@ Before finishing a run, the agent should ask itself:
 - Added category `personal` (Life) and its placeholder icon (🌱) in the Homepage `icons` map
 - Updated the used-colour list (MHA Vigilantes was missing) and the available colours
 - New rules 14–17: misspellings & lemma matches, context notes → the real expression, comparisons → Vocabulary Insights, no nested italics in sense labels, unclear input stays in the inbox
+
+### 2026-11-10 — Run: Life (To-Do list)
+- 39 new cards (*jinx, saddle, grease, surveillance, stakeholder, understandability, fathom, unfathomable, stroking, tingly, tote bag, straps, otherworldly, oar, jagged, rugged, limestone, breeze, creaky, clink, sprinkling, endeavour, baffling, steeply, unforeseeable, tout, tantrum, douchebaggy, damper, dismissive, skyscraper, kot, plumber, asset, safe haven, out of thin air, alchemy, ethereal, a hankering for*); each researched on 3+ dictionaries (Cambridge, Merriam-Webster, Oxford, Collins, Longman, Wiktionary, Etymonline)
+- Enriched 4 cards: *afloat* (Life example, collocations, etymology), *buckle* (cross-reference, example), *strip* (four noun senses), *dubious* (two new senses, usage notes)
+- 16 reciprocal `⚠️ Similar meaning` lines, 3 passive links (*surveillance* in `tap into`, *breeze* in `cinch`, *asset* in `prized`)
+- Left `string by` in the To-Do list: not a documented phrase (closest: *string someone along*); asked the user where it was seen
+- Misspelling fixed: *douchbaggy* → *douchebaggy*; *stakeholders* + *stakeholder* merged into one card
+- Updated the vault notes: `Views/vocab-explorer.js` replaced `word-browser.js`; the To-Do list no longer has a `## 🆕 To Learn` heading and the inbox folder is gone; new rules 18–23 (line endings, listed form is kept, informal/regional words, Life-themed examples, link density, new senses on existing cards)

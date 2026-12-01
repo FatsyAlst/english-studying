@@ -42,6 +42,7 @@ From Latin "obnoxious" (exposed to harm, liable to), composed of "ob-" (toward) 
 > - "Obnoxious" is a strong negative descriptor used for people or behaviors.
 > - Can describe both actions and the people who perform them.
 > - Often used in informal contexts to express strong disapproval.
+> - ⚠️ Similar meaning in [[douchebaggy]] (from [[Life]])
 
 ---
 

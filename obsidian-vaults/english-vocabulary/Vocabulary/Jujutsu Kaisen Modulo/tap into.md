@@ -45,7 +45,7 @@ From *tap* (Old English *tæppa*, a stopper for a cask) combined with *into*. Th
 > - Inseparable phrasal verb — you cannot say *"tap something into"*; it is always *"tap into something."*
 > - Highly versatile: works with abstract concepts (emotions, potential) and concrete ones (markets, databases).
 > - Very common in business language: *"tap into new markets," "tap into demand."*
-> - The surveillance meaning (wiretapping) comes from physically connecting to a telephone wire.
+> - The [[surveillance]] meaning (wiretapping) comes from physically connecting to a telephone wire.
 > - 📺 Also encountered in [[Mushoku Tensei]]
 
 ---

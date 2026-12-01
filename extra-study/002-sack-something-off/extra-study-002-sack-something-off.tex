@@ -1,0 +1,376 @@
+% =============================================================
+%  Extra Study #002 — BBC Learning English · The English We Speak
+%  "Sack something off"
+%  Companion sheet: use it while you listen
+%  (Unofficial study sheet; not made by or endorsed by the BBC.)
+% =============================================================
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tipa}
+\usepackage{amssymb}
+\usepackage[margin=2cm,top=1.6cm,bottom=1.8cm]{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usetikzlibrary{shapes,positioning,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- red / black / white palette ----------
+\definecolor{bred}{HTML}{B80000}
+\definecolor{breddark}{HTML}{7A0000}
+\definecolor{bredlight}{HTML}{FBECEC}
+\definecolor{ink}{HTML}{141414}
+\definecolor{grey}{HTML}{5A5A5A}
+\definecolor{greylight}{HTML}{F2F2F2}
+\definecolor{sky}{HTML}{1F5FA8}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.4em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{grey}Extra Study \#002 · Companion to \textit{The English We Speak} · BBC Learning English (unofficial)}
+\fancyfoot[R]{\footnotesize\color{grey}\thepage}
+
+% ---------- boxes (same family as sheet #001, new colours) ----------
+\newtcolorbox{wordcard}[2]{enhanced,breakable,colback=white,colframe=ink,
+  boxrule=1pt,arc=1mm,left=3mm,right=3mm,top=3mm,bottom=2mm,
+  fonttitle=\bfseries\large,coltitle=white,colbacktitle=bred,
+  title={#1\quad{\normalsize\textnormal{\let\ipa\ipatitle #2}}},
+  attach boxed title to top left={yshift=-2mm,xshift=3mm},
+  boxed title style={arc=0mm,boxrule=0pt},before skip=9pt,after skip=6pt}
+
+\newtcolorbox{tipbox}[1][Tip]{enhanced,colback=greylight,colframe=ink,boxrule=0pt,leftrule=3pt,
+  arc=0mm,left=2mm,right=2mm,top=1mm,bottom=1mm,
+  title={\bfseries #1},fonttitle=\small,coltitle=bred,colbacktitle=greylight,
+  attach title to upper={\ \ },before skip=5pt,after skip=4pt}
+
+\newtcolorbox{infobox}[1]{enhanced,breakable,colback=greylight,colframe=ink,boxrule=0.8pt,arc=1mm,
+  title={\bfseries #1},coltitle=white,colbacktitle=ink,left=3mm,right=3mm,before skip=6pt}
+
+\newtcolorbox{warnbox}[1]{enhanced,colback=bredlight,colframe=bred,boxrule=0.8pt,arc=1mm,
+  title={\bfseries #1},coltitle=white,colbacktitle=bred,left=3mm,right=3mm}
+
+\newtcolorbox{exbox}[2][breakable]{enhanced,#1,colback=white,colframe=bred,
+  boxrule=0.8pt,arc=1mm,title={\bfseries #2},coltitle=white,colbacktitle=bred,
+  left=3mm,right=3mm,before skip=8pt}
+
+\newcommand{\heard}{\unskip\nobreak\hfill\mbox{\small\color{bred}$\square$ heard it at \underline{\hspace{1.4cm}}}}
+\newcommand{\ipa}[1]{{\color{breddark}\textipa{#1}}}
+\newcommand{\ipatitle}[1]{{\color{white}\textipa{#1}}}
+\newcommand{\blank}[1][2.6cm]{\underline{\hspace{#1}}}
+\newcommand{\ex}[1]{\textit{\color{ink!85}``#1''}}
+\newcommand{\sect}[1]{\section*{\color{ink}\textcolor{bred}{\rule[-1pt]{4pt}{12pt}}\ \ #1}}
+
+\begin{document}
+
+% =================== HEADER ===================
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[ink] (current page.north west) rectangle ($(current page.north east)+(0,-3.1cm)$);
+  \fill[bred] ($(current page.north west)+(0,-3.1cm)$) rectangle ($(current page.north east)+(0,-3.35cm)$);
+  \node[anchor=north west,text=white,font=\bfseries\small] at ($(current page.north west)+(2cm,-0.55cm)$)
+    {EXTRA STUDY \#002 \quad·\quad Companion to \textit{The English We Speak} \quad·\quad BBC Learning English};
+  \node[anchor=north west,text=white,font=\bfseries\Huge] at ($(current page.north west)+(2cm,-1.2cm)$) {Sack something off};
+  \node[anchor=north west,text=white!80,font=\small] at ($(current page.north west)+(2cm,-2.35cm)$)
+    {Intermediate level \quad·\quad $\approx$ 3 min audio \quad·\quad Episode 261005 · 5 October 2026 \quad·\quad a phrasal verb about cancelling plans};
+\end{tikzpicture}
+\vspace*{2.05cm}
+
+\begin{multicols}{2}
+\textbf{\color{bred}Listen:} \href{https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261005}{\color{sky}\underline{episode page on bbc.co.uk}} (audio and free transcript; full links below).\\
+\textbf{\color{bred}Presenters:} Feifei and Georgie, plus three example sentences from their colleagues.\\
+\textbf{\color{bred}What it covers:} one informal phrasal verb, \textbf{sack something off}: what it means, how people use it, and where the object goes.
+
+\columnbreak
+\textbf{\color{bred}How to use this sheet}
+\begin{enumerate}
+  \item Do the \textbf{warm-up}, then listen once \emph{without} reading.
+  \item Listen again with the \textbf{cards}: they follow the episode step by step. Answer the \textit{Listen for} questions and note the times.
+  \item Check with the transcript, then do the \textbf{exercises}. Answers are on the last page.
+\end{enumerate}
+\end{multicols}
+\vspace{-4pt}
+{\footnotesize\textbf{\color{bred}Page:} \href{https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261005}{\color{sky}https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak\_2026/ep-261005}\\
+\textbf{\color{bred}Audio:} \href{https://downloads.bbc.co.uk/learningenglish/features/tews/261005_tews_sack_something_off_download.mp3}{\color{sky}https://downloads.bbc.co.uk/learningenglish/features/tews/261005\_tews\_sack\_something\_off\_download.mp3}}
+
+\begin{infobox}{Where this sheet comes from}
+The cards follow the episode's transcript in order, with the presenters' lines paraphrased or quoted only in short pieces. I could not play the audio, so the times are for you to fill in. Anything marked \textbf{[extra]} is \emph{not} in the episode: it is standard British usage added for you.
+\end{infobox}
+
+% =================== WARM-UP ===================
+\begin{exbox}{Before you listen · warm-up (2 min)}
+\begin{enumerate}
+  \item You are exhausted and you have plans \emph{every} night this week. What do you do, and what do you tell your friends?
+  \item You know \textbf{a sack} (a large, strong bag) and maybe \textbf{to sack someone}. Guess: if you \textbf{sack off} your plans, do you \emph{finish} them, \emph{move} them or \emph{drop} them?
+  \item The presenters call it a \textbf{separable} phrasal verb. What do you think that means for the word order?
+\end{enumerate}
+\end{exbox}
+
+% =================== THE EPISODE ===================
+\sect{The episode, step by step}
+
+\begin{wordcard}{1 · the situation}{Georgie's week}
+Feifei asks Georgie how she is. \textbf{Listen for:} how does Georgie feel, and what is her problem this week? What does she call her mistake (two words)?\heard\\[2pt]
+Feeling: \blank[3cm] \quad Problem: \blank[5.2cm] \quad ``\blank[1.2cm] \blank[1.6cm]!''\\[3pt]
+Her solution: she is going to \textbf{sack off} some of the \blank[2cm] plans and hope her friends don't mind.
+\begin{tipbox}[Grammar link · \textit{English Grammar in Use}]
+\textbf{I've got} plans = I have plans (British, \textbf{Unit 17}). \textit{What are you \textbf{going to} do? \ldots\ I'm \textbf{going to} sack off \ldots} = a decision about the future (\textbf{Unit 20}).
+\end{tipbox}
+\end{wordcard}
+
+\begin{wordcard}{2 · sack something off}{\ipa{/""s\ae k \ldots{} "6f/} \quad phrasal verb, informal}
+\begin{minipage}[t]{0.72\linewidth}\vspace{0pt}
+\textbf{Georgie's explanation, in two steps:}\heard
+\begin{enumerate}
+  \item Here, \textit{sack off plans} means \textbf{cancel} plans.
+  \item More broadly: to \textbf{stop} or \textbf{avoid} doing something because you feel too \textbf{lazy}, or you would rather be doing something else.
+\end{enumerate}
+\textbf{Dictionary style:} to decide not to do something you had planned or were expected to do, or to give it up.
+
+\textbf{[extra] Feeling:} relaxed and a bit cheeky. Fine with friends and teammates, not for an email to your professor.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.25\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth]{img/sack.png}\\[-1pt]
+{\scriptsize\color{grey}\textbf{a sack}: a large, strong bag.\\\ [extra] The verb began as ``give someone the sack''.}
+\end{minipage}
+\end{wordcard}
+
+\begin{wordcard}{3 · Feifei's example}{the gym}
+\textbf{Listen for:} where is Feifei supposed to be going later, and what would she rather do?\heard\\[2pt]
+Supposed to: \blank[5cm] \quad Would rather: \blank[5cm]\\[3pt]
+\textbf{The pattern to steal:} \textit{I'm supposed to be \blank[1cm]-ing \ldots, but I'd rather sack \textbf{that} off and \ldots}
+\begin{tipbox}[Grammar link · \textit{English Grammar in Use}]
+\textbf{be supposed to} = it is arranged or expected, often different from what really happens (\textbf{Unit 45}: \textit{I'm supposed to be meeting Chris in ten minutes}). \textbf{I'd rather} + infinitive without \textit{to} = I would prefer to (\textbf{Unit 59}): \textit{I'd rather \textbf{watch} TV}, not \textit{to watch}.
+\end{tipbox}
+\end{wordcard}
+
+\begin{wordcard}{4 · three examples from colleagues}{listen and complete}
+Three different voices, three situations. Complete the table while you listen.\heard
+
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}l|X|X|X@{}}
+ & What did they sack off? & Why? & What did they do instead?\\\hline
+1 & & & \\\hline
+2 & & & \emph{(not said)}\\\hline
+3 & & & \\
+\end{tabularx}
+\renewcommand{\arraystretch}{1}
+
+\textbf{Notice:} all three speakers use the same frame: \textit{\ldots\ so I/we \textbf{decided to sack it off}} (and \ldots\ \textbf{instead}). \textit{decide} + \textit{to} + verb is \textbf{Unit 54}.
+\end{wordcard}
+
+\begin{wordcard}{5 · the shape: sack \blank[0.8cm] off}{separable}
+Georgie says it is a \textbf{separable} phrasal verb: the object can go at the end or in the middle. Her pair:\heard
+
+\begin{tabularx}{\linewidth}{@{}X X@{}}
+$\checkmark$ \textit{sack off \textbf{a plan}} & $\checkmark$ \textit{sack \textbf{a plan} off}\\
+\end{tabularx}
+
+Then she makes a joke with it. \textbf{Listen for:} what does she suggest sacking off? \blank[5.5cm]\\
+And Feifei's answer: ``Don't be \blank[1.5cm]!''
+\begin{tipbox}[{[extra]} Grammar link · \textit{English Grammar in Use} Unit 137]
+With a \textbf{pronoun} (it / that / them) only the middle position works: \textit{sack \textbf{it} off}, never \textit{sack off it}, just like \textit{turn \textbf{it} on}. That is why every example in card 4 says \textit{sack it off}. \textbf{Unit 140} has two more formal cousins: \textbf{call something off} (= cancel) and \textbf{put something off} (= delay).
+\end{tipbox}
+\end{wordcard}
+
+\begin{wordcard}{6 · the recap}{three verbs}
+The programme ends with a recap.\heard\\ Georgie gives the meaning with three verbs:\\[2pt]
+to \blank[2.2cm] something, \blank[2.2cm] or \blank[2.2cm] doing something.\\[2pt]
+\textbf{British form:} she says \textit{we \textbf{learnt}} \ipa{/l3:nt/}. \textit{Learned} is also correct, and is the usual American form.
+\end{wordcard}
+
+\begin{infobox}{Words from the episode to listen for}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}l l X@{}}
+exhausted & \ipa{/Ig"zO:stId/} & extremely tired. The \textit{h} is silent.\\
+sensible & \ipa{/"sens@bl/} & showing good judgement; practical. (Not the same as \textit{sensitive}.)\\
+optional & \ipa{/"6pS@n@l/} & that you can choose to do or not do; not compulsory.\\
+takeaway & \ipa{/"teIk@weI/} & (British) a cooked meal that you buy and eat at home. American: \textit{takeout}.\\
+recap & \ipa{/"ri:k\ae p/} & a short repetition of the main points.\\
+\end{tabularx}
+\end{infobox}
+
+% =================== BEYOND ===================
+\sect{[extra] Beyond the episode}
+
+\begin{minipage}[t]{0.80\linewidth}\vspace{0pt}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}l X@{}}
+sack someone off & drop a person: cancel on them or stop seeing them. \ex{He sacked me off to watch the match.}\\
+sack someone & (British) dismiss them from their job. \ex{They sacked the manager.}\\
+get the sack & (British) lose your job. \ex{He got the sack for being late.}\\
+hit the sack & go to bed. \ex{I'm shattered. I'm going to hit the sack.}\\
+bin something (off) & (British) throw a plan away. \ex{Let's bin it off and get a takeaway.}\\
+give it a miss & choose not to go or take part. \ex{I'll give the party a miss.}\\
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.17\linewidth}\vspace{0pt}\centering
+\includegraphics[width=1.5cm]{img/sleep.png}\\[-2pt]
+{\scriptsize\bfseries\color{grey}hit the sack}\\[4pt]
+\includegraphics[width=1.5cm]{img/bin.png}\\[-2pt]
+{\scriptsize\bfseries\color{grey}bin it off}
+\end{minipage}
+
+\medskip
+\begin{minipage}[t]{0.56\linewidth}\vspace{0pt}
+\textbf{How it sounds.} In \textit{sack it off} every word ends in a consonant and the next starts with a vowel, so they join up:
+
+\begin{center}
+\begin{tikzpicture}[font=\large\bfseries]
+  \node (a) at (0,0) {sack};
+  \node (b) at (1.3,0) {it};
+  \node (c) at (2.4,0) {off};
+  \draw[bred,line width=1.2pt] (0.45,-0.28) to[bend right=50] (1.12,-0.28);
+  \draw[bred,line width=1.2pt] (1.48,-0.28) to[bend right=50] (2.08,-0.28);
+  \node[font=\normalsize\normalfont] at (5.3,0) {$\rightarrow$\ \ ``sa-ki-\textbf{toff}''\ \ \ipa{/""s\ae kIt"6f/}};
+\end{tikzpicture}
+\end{center}
+
+\textbf{Stress the last word:} sack it \textbf{OFF}. \textbf{Glottal stop:} many speakers swallow the /t/ in \textit{it}: ``sa-ki'-off'' \ipa{[""s\ae kIP"6f]}. \textbf{Short British \textit{o}:} \textit{off} is \ipa{/6f/}, the same vowel as \textit{got}. Listen to how the three colleagues say \textit{sack it off} in card 4.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}
+\begin{tipbox}[In your games]
+\ex{Sack it off, we're not winning this round.} = give up on this, save for the next one.\\[2pt]
+\ex{Sack off B, everyone go A.} = forget that plan.\\[2pt]
+\ex{I'm gonna sack it off for tonight, lads.} = I'm logging off.
+\end{tipbox}
+\end{minipage}
+
+\textbf{How formal is it?}
+\begin{center}
+\begin{tikzpicture}[font=\small,
+  box/.style={draw=ink,line width=0.7pt,minimum height=1.15cm,text width=3.55cm,align=center,inner sep=3pt}]
+  \node[box,fill=white] (a) at (0,0) {\textbf{cancel · postpone}\\formal, written};
+  \node[box,fill=greylight] (b) at (4.1,0) {\textbf{call off · put off}\\neutral (\textit{EGU} Unit 140)};
+  \node[box,fill=bredlight] (c) at (8.2,0) {\textbf{skip · give it a miss}\\everyday, friendly};
+  \node[box,fill=bred,text=white] (d) at (12.3,0) {\textbf{sack off · bin off}\\British, informal};
+  \draw[->,line width=1.2pt,grey] (-1.9,-0.95) -- (14.2,-0.95); \node[anchor=north west,font=\footnotesize,grey] at (-1.9,-1.0) {more formal}; \node[anchor=north east,font=\footnotesize,grey] at (14.2,-1.0) {more casual};
+\end{tikzpicture}
+\end{center}
+
+% =================== EXERCISES ===================
+\sect{Now you try · after you listen}
+\small
+
+\begin{exbox}[unbreakable]{A · Quiz: what happened in the episode?}
+True (T) or false (F)? Correct the false ones.
+\begin{enumerate}
+  \item Georgie has plans every night this week and feels full of energy. \hfill \blank[1cm]
+  \item She is going to sack off \emph{all} of her plans. \hfill \blank[1cm]
+  \item Feifei thinks sacking off some plans is a sensible idea. \hfill \blank[1cm]
+  \item You can sack something off because you feel lazy. \hfill \blank[1cm]
+  \item The work training in the first example was compulsory. \hfill \blank[1cm]
+  \item Feifei agrees to sack off the rest of the programme. \hfill \blank[1cm]
+\end{enumerate}
+\end{exbox}
+
+\begin{exbox}[unbreakable]{B · Word order: right or wrong?}
+Tick the correct sentences and fix the wrong ones.
+\begin{enumerate}
+  \item We sacked off the walking tour and went to the hotel. \hfill \blank[5cm]
+  \item The training was boring, so I sacked off it. \hfill \blank[5cm]
+  \item I had plans every night but I sacked them off. \hfill \blank[5cm]
+  \item She sacked the gym off and watched TV. \hfill \blank[5cm]
+  \item I'm supposed to cook tonight, but I'd rather sack off that. \hfill \blank[5cm]
+\end{enumerate}
+\end{exbox}
+
+\begin{exbox}[unbreakable]{C · Fill the gaps (words from the episode)}
+Use: \textbf{exhausted · sensible · optional · takeaway · instead · rather · supposed · lazy}
+\begin{enumerate}
+  \item I can't be bothered to cook. Let's get a \blank[2.4cm].
+  \item The Friday seminar is \blank[2.4cm], so half the class sacks it off.
+  \item I'm \blank[2.4cm] to be revising, but I'd \blank[2.4cm] play a few games.
+  \item We sacked off the cinema and stayed in \blank[2.4cm].
+  \item After a twelve-hour shift she was completely \blank[2.4cm].
+  \item Going to bed early before an exam is a \blank[2.4cm] idea.
+  \item ``Come on, one more lap. Don't be \blank[2.4cm]!''
+\end{enumerate}
+\end{exbox}
+
+\begin{exbox}[unbreakable]{D · Say it like Feifei and the colleagues}
+Rewrite each idea with the frame given.
+\begin{enumerate}
+  \item (lab report tonight / prefer: go to bed) \quad \textit{I'm supposed to be \ldots, but I'd rather sack \ldots\ off and \ldots}\\ \blank[\linewidth]
+  \item (the 9 a.m. lecture / too tired / stayed in bed) \quad \textit{\ldots, so I decided to sack it off and \ldots\ instead.}\\ \blank[\linewidth]
+  \item (ranked match / team kept leaving / played something else) \quad \textit{\ldots, so we decided to \ldots}\\ \blank[\linewidth]
+\end{enumerate}
+\end{exbox}
+
+\begin{exbox}[unbreakable]{E · Pronunciation: link it}
+Draw a link ($\smile$) wherever a consonant joins the next vowel. Then say each line three times, faster each time, with the stress on the last word.
+\begin{enumerate}
+  \item sack it off \qquad 2.\ \ sack that off \qquad 3.\ \ call it off \qquad 4.\ \ put it off \qquad 5.\ \ sacked it off \ \textit{(what happens to -ed?)}
+\end{enumerate}
+\end{exbox}
+
+\begin{exbox}[unbreakable]{F · Your turn (speaking)}
+You are Georgie this week: exhausted, with plans every night. Record a 20-second voice message to a friend. Say what you have got on, which plans you are \textbf{going to sack off}, what you \textbf{would rather} do, and add one thing you \textbf{are supposed to} do but won't.\\[6pt]
+Notes: \blank[14.5cm]\\[8pt]
+\blank[\linewidth]
+\end{exbox}
+
+% =================== ANSWER KEY ===================
+\newpage\normalsize
+\sect{Answer key}
+
+\begin{infobox}{Warm-up}
+\textbf{1.} Open answer. \textbf{2.} You \emph{drop} them. \textbf{3.} The object can go after \textit{off} or between \textit{sack} and \textit{off}.
+\end{infobox}
+
+\begin{infobox}{Cards (check against the transcript)}
+\textbf{1.} Feeling: exhausted. Problem: plans every night this week. ``Big error!'' She will sack off some of the \textit{bigger} plans.
+\textbf{3.} Supposed to: go to the gym later. Would rather: watch TV.\\
+\textbf{4.} \textit{1:} the work training; it is optional and very boring; got some coffee. \textit{2:} a walking tour in Paris; too tired after the flight. \textit{3:} buying ingredients for dinner; feeling lazy; got a takeaway.\\
+\textbf{5.} The rest of the programme. ``Don't be \textit{lazy}!'' \quad \textbf{6.} cancel, avoid, stop.
+\end{infobox}
+
+\begin{infobox}{A · Quiz}
+1 F (she is exhausted) \quad 2 F (only some of the bigger ones) \quad 3 T \quad 4 T \quad 5 F (it was optional) \quad 6 F (they still have to do the recap)
+\end{infobox}
+
+\begin{infobox}{B · Word order}
+1 $\checkmark$ \quad 2 $\times$ \(\rightarrow\) \textit{I sacked \textbf{it} off} \quad 3 $\checkmark$ \quad 4 $\checkmark$ \quad 5 $\times$ \(\rightarrow\) \textit{I'd rather sack \textbf{that} off}
+\end{infobox}
+
+\begin{infobox}{C · Gaps}
+1 takeaway \quad 2 optional \quad 3 supposed, rather \quad 4 instead \quad 5 exhausted \quad 6 sensible \quad 7 lazy
+\end{infobox}
+
+\begin{infobox}{D · Possible answers}
+1 \ex{I'm supposed to be writing my lab report tonight, but I'd rather sack that off and go to bed.}\\
+2 \ex{I was too tired for the 9 a.m.\ lecture, so I decided to sack it off and stay in bed instead.}\\
+3 \ex{The team kept leaving the ranked match, so we decided to sack it off and play something else instead.}
+\end{infobox}
+
+\begin{infobox}{E · Linking}
+1 sack\(\smile\)it\(\smile\)off \quad 2 sack that\(\smile\)off (no link between \textit{sack} and \textit{that}) \quad 3 call\(\smile\)it\(\smile\)off \quad 4 put\(\smile\)it\(\smile\)off\\
+5 sacked\(\smile\)it\(\smile\)off: \textit{-ed} is pronounced /t/ after /k/, and that /t/ links to \textit{it}: ``sack-ti-toff'' \ipa{/""s\ae ktIt"6f/}.
+\end{infobox}
+
+\begin{infobox}{F · Model answer}
+\ex{Hi mate. I'm exhausted and I've got something on every night this week: football on Tuesday, the quiz on Wednesday and a group meeting on Thursday. Big error! I'm going to sack off the quiz and football, because I'd rather stay in and get a takeaway. I'm supposed to be going to the gym as well, but I think I'll sack that off too. Fancy a few games on Friday instead?}
+\end{infobox}
+
+\vfill
+\begin{tcolorbox}[colback=white,colframe=grey!60,boxrule=0.4pt,arc=1mm,left=2mm,right=2mm,top=1mm,bottom=1mm,fontupper=\scriptsize]
+\textbf{Image credits (Wikimedia Commons):}
+\textit{Dirty gunny sacks with isolated white background} by Miss Puzzle, CC BY-SA 4.0.
+Emoji ``sleeping face'' (U+1F634) and ``wastebasket'' (U+1F5D1) from Google Noto Emoji, Apache License 2.0.
+\end{tcolorbox}
+\begin{center}\small\color{grey}
+An unofficial study sheet to go with the BBC Learning English episode; it is not made or endorsed by the BBC.\\
+The episode and its transcript are \copyright\ BBC; this sheet paraphrases them and quotes only short phrases for study.
+\end{center}
+
+\end{document}

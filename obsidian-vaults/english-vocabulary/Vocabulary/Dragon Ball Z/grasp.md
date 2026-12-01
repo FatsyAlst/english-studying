@@ -63,6 +63,7 @@ From Middle English *graspen*, of uncertain origin. Possibly related to German *
 > - Often used in academic/intellectual contexts for understanding.
 > - 📺 Also encountered in [[Mushoku Tensei]]
 > - ⚠️ Similar meaning in [[wrap one's head around]] (from [[Mushoku Tensei]])
+> - ⚠️ Similar meaning in [[fathom]] (from [[Life]])
 
 ---
 

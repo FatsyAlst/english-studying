@@ -6,5 +6,6 @@
     "vocabulary-theme",
     "pdf-fix"
   ],
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }

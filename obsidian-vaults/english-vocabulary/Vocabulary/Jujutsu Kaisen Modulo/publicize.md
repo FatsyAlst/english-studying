@@ -46,6 +46,7 @@ From "public" (Latin *publicus* 'of the people') + "-ize" (suffix forming verbs)
 > - Related noun: publicity (the public attention itself).
 > - Synonyms: advertise, promote, broadcast, announce, publicize.
 > - Can be used positively (announce good news) or negatively (expose wrongdoing).
+> - ⚠️ Similar meaning in [[tout]] (from [[Life]])
 
 ---
 

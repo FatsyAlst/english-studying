@@ -51,6 +51,7 @@ From Middle English craven, possibly from Old Norse krafan (to demand, require).
 > - Can refer to physical cravings (pregnancy) or emotional desires
 > - More intense than simply "wanting" something
 > - Often used with food, but can apply to experiences or objects
+> - ⚠️ Similar meaning in [[a hankering for]] (from [[Life]])
 
 ---
 

@@ -47,6 +47,7 @@ From "brush" (to clean with a brush) + "off" (away, removed). The phrasal verb c
 > - Suggests a quick, careless response
 > - "The brush-off" is a noun phrase meaning rejection or dismissal
 > - ⚠️ Similar meaning in [[pay it no mind]] (from [[Mushoku Tensei]])
+> - ⚠️ Similar meaning in [[dismissive]] (from [[Life]])
 
 ---
 

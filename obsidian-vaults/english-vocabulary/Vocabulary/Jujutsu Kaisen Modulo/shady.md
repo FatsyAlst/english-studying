@@ -59,6 +59,7 @@ From **"shade"** + **"-y"** suffix. The figurative meaning comes from the idea o
 > - The figurative meaning (dishonest) is always negative.
 > - The slang meaning (evasive) is common among younger speakers.
 > - Context determines which meaning is intended.
+> - ⚠️ Similar meaning in [[dubious]] (from [[Dragon Ball Z]])
 
 ---
 

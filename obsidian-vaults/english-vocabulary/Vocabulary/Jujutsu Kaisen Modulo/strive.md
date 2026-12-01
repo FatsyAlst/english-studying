@@ -42,6 +42,7 @@ From Middle English *striven*, from Old French *estriver* ("to compete, quarrel"
 > - **Past participle:** "striven" (traditional) or "strived" (modern).
 > - Common prepositions: strive **for** (noun), strive **to** (verb), strive **toward** (goal).
 > - Positive connotation — suggests admirable, virtuous effort.
+> - ⚠️ Similar meaning in [[endeavour]] (from [[Life]])
 
 ---
 

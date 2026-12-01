@@ -12,6 +12,7 @@ A metal or plastic fastener used to join the ends of a belt, strap, or similar i
 > - The belt buckle was made of solid gold.
 > - He polished the shoe buckle until it shone.
 > - The harness had a sturdy buckle for safety.
+> - The tote bag has leather straps with metal buckles.
 
 ### Sense 2 — *verb* (Common)
 To fasten or close something with a buckle.
@@ -70,6 +71,7 @@ From Old French *bocle* (12th c.) 'boss of a shield,' from Latin *buccula* 'chee
 > - 'Buckle up' is a common safety phrase for seatbelts.
 > - Figurative 'buckle under' means to yield or fail.
 > - 'Buckle down' means to work hard or apply oneself.
+> - 📺 Also encountered in [[Life]]
 
 ---
 
@@ -81,3 +83,4 @@ From Old French *bocle* (12th c.) 'boss of a shield,' from Latin *buccula* 'chee
 > | Buckle your seatbelt before driving. | Prenda o cinto de segurança antes de dirigir. |
 > | The hot pavement began to buckle. | O asfalto quente começou a entortar. |
 > | She refused to buckle under the intense pressure. | Ela se recusou a ceder sob a intensa pressão. |
+> | The tote bag has leather straps with metal buckles. | A ecobag tem alças de couro com fivelas de metal. |

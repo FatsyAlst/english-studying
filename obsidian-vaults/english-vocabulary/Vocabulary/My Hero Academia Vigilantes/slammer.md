@@ -40,6 +40,7 @@ From the verb "slam" (to shut forcefully). The term refers to the slamming sound
 > - Informal/slang vocabulary
 > - Similar terms: jail, prison, pen, pokey, big house
 > - Common in crime fiction and casual speech
+> - ⚠️ Similar meaning in [[clink]] (from [[Life]])
 
 ---
 

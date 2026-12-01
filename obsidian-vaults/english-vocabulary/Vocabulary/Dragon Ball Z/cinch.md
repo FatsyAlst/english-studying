@@ -51,7 +51,7 @@ From Spanish *cincha* "saddle girth" (Latin *cingula* "belt"), via 19th-century 
 ---
 ## 💡 Usage Notes
 > [!tip] Notes
-> - Synonyms: *a piece of cake*, *a breeze*, *child's play*, *easy-peasy* (BrE).
+> - Synonyms: *a piece of cake*, *a [[breeze]]*, *child's play*, *easy-peasy* (BrE).
 > - *Cinch the win* (sport) = make it certain.
 > - ⚠️ Similar meaning in [[shoo-in]] (from [[Dragon Ball Z]])
 > - ⚠️ Similar meaning in [[break a sweat]] (from [[Mushoku Tensei]])

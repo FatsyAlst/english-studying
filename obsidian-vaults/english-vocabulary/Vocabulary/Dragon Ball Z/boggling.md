@@ -37,6 +37,8 @@ Verb 'boggle' from late 16th century Scots, probably from *bogle* 'hobgoblin, sp
 > - Implies overwhelming scale/effect.
 > - Positive/neutral for amazement.
 > - Synonyms: astounding, staggering.
+> - ⚠️ Similar meaning in [[baffling]] (from [[Life]])
+> - ⚠️ Similar meaning in [[unfathomable]] (from [[Life]])
 
 ---
 

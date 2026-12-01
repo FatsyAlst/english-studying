@@ -40,6 +40,7 @@ Late 16th century (originally Scots): un- 'not' + canny ('safe, prudent, knowing
 > - Describes something strange, mysterious, or eerie in a slightly frightening way.
 > - Often used with 'resemblance,' 'ability,' or 'feeling.'
 > - Related concept: 'uncanny valley' – when something looks almost human but feels eerie/creepy (robots, dolls).
+> - ⚠️ Similar meaning in [[otherworldly]] (from [[Life]])
 
 ---
 

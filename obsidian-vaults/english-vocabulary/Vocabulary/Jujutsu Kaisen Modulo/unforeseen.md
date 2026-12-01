@@ -47,6 +47,7 @@ From "un-" (not) + "foresee" (to see beforehand), derived from Old English *fore
 > - Common phrase: "due to unforeseen circumstances"
 > - Suggests helplessness or inability to control events
 > - Opposite: anticipated, expected, foreseen, planned
+> - ⚠️ Similar meaning in [[unforeseeable]] (from [[Life]])
 
 ---
 

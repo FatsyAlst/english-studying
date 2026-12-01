@@ -47,6 +47,7 @@ From Greek "skeptikos," meaning "inquiring" or "reflective" (from "skeptesthai,"
 > - Synonymous with "doubtful," "dubious," or "cynical"
 > - Implies questioning based on reason, not faith
 > - ⚠️ Similar meaning in [[skepticism]] (from [[Dragon Ball Z]])
+> - ⚠️ Similar meaning in [[dubious]] (from [[Dragon Ball Z]])
 
 ---
 

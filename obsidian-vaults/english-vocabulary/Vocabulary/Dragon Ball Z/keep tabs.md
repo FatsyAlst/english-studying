@@ -42,6 +42,7 @@ From "tabs" (short for tabulations or records), originally referring to written 
 > - Always followed by "on"
 > - Suggests vigilant, ongoing monitoring
 > - Common in military and competitive contexts
+> - ⚠️ Similar meaning in [[surveillance]] (from [[Life]])
 
 ---
 

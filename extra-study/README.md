@@ -52,3 +52,4 @@ Used in this order, wrapping round to the first one after the last.
 | # | Date | Source | Series / type | Item | Sheet |
 |:-:|------|--------|---------------|------|-------|
 | 001 | 2026-11-01 | English by Jay | Video · British vocabulary & pronunciation | [The English words you don't learn unless you go to England.](https://www.youtube.com/watch?v=IXuJSwk1gck) | [PDF](./001-english-words-england/extra-study-001-english-words-england.pdf) · [TeX](./001-english-words-england/extra-study-001-english-words-england.tex) |
+| 002 | 2026-11-11 | BBC Learning English | The English We Speak · podcast episode (one British informal expression) | [Sack something off](https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261005) | [PDF](./002-sack-something-off/extra-study-002-sack-something-off.pdf) · [TeX](./002-sack-something-off/extra-study-002-sack-something-off.tex) |
